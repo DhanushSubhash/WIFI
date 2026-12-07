@@ -1,0 +1,96 @@
+[2026-12-07 09:07:42] ─── log rotated ───
+[2026-12-07 09:07:44] network drop detected
+[2026-12-07 09:07:44] trying VML24CS226 (random #1/357)
+[2026-12-07 09:07:44] ✅ connected as VML24CS226
+[2026-12-07 09:07:45] network restored
+[2026-12-07 09:07:57] speed sample: 83.67 MB/s
+[2026-12-07 09:08:12] speed sample: 45.94 MB/s
+[2026-12-07 09:08:42] speed sample: 45.46 MB/s
+[2026-12-07 09:08:57] speed sample: 89.77 MB/s
+[2026-12-07 09:09:12] speed sample: 53.18 MB/s
+[2026-12-07 09:09:27] speed sample: 92.05 MB/s
+[2026-12-07 09:09:42] speed sample: 40.67 MB/s
+[2026-12-07 09:09:57] speed sample: 49.13 MB/s
+[2026-12-07 09:10:12] speed sample: 37.92 MB/s
+[2026-12-07 09:10:27] speed sample: 47.02 MB/s
+[2026-12-07 09:10:42] speed sample: 54.19 MB/s
+[2026-12-07 09:10:57] speed sample: 45.45 MB/s
+[2026-12-07 09:11:12] speed sample: 36.30 MB/s
+[2026-12-07 09:11:27] speed sample: 49.92 MB/s
+[2026-12-07 09:11:42] speed sample: 46.82 MB/s
+[2026-12-07 09:11:57] speed sample: 46.63 MB/s
+[2026-12-07 09:12:12] speed sample: 50.93 MB/s
+[2026-12-07 09:12:27] speed sample: 53.22 MB/s
+[2026-12-07 09:12:57] speed sample: 51.36 MB/s
+[2026-12-07 09:13:12] speed sample: 46.94 MB/s
+[2026-12-07 09:13:27] speed sample: 57.17 MB/s
+[2026-12-07 09:13:42] speed sample: 44.35 MB/s
+[2026-12-07 09:13:57] speed sample: 48.07 MB/s
+[2026-12-07 09:14:12] speed sample: 44.03 MB/s
+[2026-12-07 09:14:27] speed sample: 91.07 MB/s
+[2026-12-07 09:14:42] speed sample: 47.04 MB/s
+[2026-12-07 09:14:57] speed sample: 50.47 MB/s
+[2026-12-07 09:15:12] speed sample: 47.33 MB/s
+[2026-12-07 09:15:20] network drop detected
+[2026-12-07 09:15:20] trying VML24CE011 (random #1/357)
+[2026-12-07 09:15:20] ✅ connected as VML24CE011
+[2026-12-07 09:15:21] network restored
+[2026-12-07 09:15:27] speed sample: 51.35 MB/s
+[2026-12-07 09:15:47] speed sample: 1.53 MB/s
+[2026-12-07 09:15:57] speed sample: 44.13 MB/s
+[2026-12-07 09:16:12] speed sample: 52.06 MB/s
+[2026-12-07 09:16:27] speed sample: 0.00 MB/s
+[2026-12-07 09:16:42] speed sample: 0.00 MB/s
+[2026-12-07 09:16:57] speed sample: 0.00 MB/s
+[2026-12-07 09:17:12] speed sample: 0.00 MB/s
+[2026-12-07 09:17:27] speed sample: 0.00 MB/s
+[2026-12-07 09:17:30] network drop detected
+[2026-12-07 09:17:30] trying VML24ME011 (random #1/357)
+[2026-12-07 09:17:30] ✅ connected as VML24ME011
+[2026-12-07 09:17:31] network restored
+[2026-12-07 09:17:42] speed sample: 0.00 MB/s
+[2026-12-07 09:17:57] speed sample: 0.00 MB/s
+[2026-12-07 09:18:12] speed sample: 0.00 MB/s
+[2026-12-07 09:18:27] speed sample: 0.00 MB/s
+[2026-12-07 09:18:42] speed sample: 0.00 MB/s
+[2026-12-07 09:18:57] speed sample: 0.00 MB/s
+[2026-12-07 09:19:12] speed sample: 91.00 MB/s
+[2026-12-07 09:19:22] network drop detected
+[2026-12-07 09:19:22] trying VML24AD094 (random #1/357)
+[2026-12-07 09:19:22] ✅ connected as VML24AD094
+[2026-12-07 09:19:22] network restored
+[2026-12-07 09:19:27] speed sample: 0.00 MB/s
+[2026-12-07 09:19:42] speed sample: 88.99 MB/s
+[2026-12-07 09:19:57] speed sample: 0.00 MB/s
+[2026-12-07 09:20:12] speed sample: 0.00 MB/s
+[2026-12-07 09:20:27] speed sample: 0.00 MB/s
+[2026-12-07 09:20:42] speed sample: 91.02 MB/s
+[2026-12-07 09:20:57] speed sample: 0.00 MB/s
+[2026-12-07 09:21:12] speed sample: 0.00 MB/s
+[2026-12-07 09:21:27] speed sample: 0.00 MB/s
+[2026-12-07 09:21:42] speed sample: 0.00 MB/s
+[2026-12-07 09:21:57] speed sample: 0.00 MB/s
+[2026-12-07 09:22:12] speed sample: 0.00 MB/s
+[2026-12-07 09:22:27] speed sample: 0.00 MB/s
+[2026-12-07 09:22:42] speed sample: 0.00 MB/s
+[2026-12-07 09:22:57] speed sample: 0.00 MB/s
+[2026-12-07 09:23:12] speed sample: 0.00 MB/s
+[2026-12-07 09:23:27] speed sample: 0.00 MB/s
+[2026-12-07 09:23:42] speed sample: 0.00 MB/s
+[2026-12-07 09:23:57] speed sample: 0.00 MB/s
+[2026-12-07 09:24:12] speed sample: 89.51 MB/s
+[2026-12-07 09:24:27] speed sample: 0.00 MB/s
+[2026-12-07 09:24:42] speed sample: 0.00 MB/s
+[2026-12-07 09:24:57] speed sample: 0.00 MB/s
+[2026-12-07 09:25:12] speed sample: 0.00 MB/s
+[2026-12-07 09:25:27] speed sample: 0.00 MB/s
+[2026-12-07 09:25:42] speed sample: 0.00 MB/s
+[2026-12-07 09:25:57] speed sample: 67.81 MB/s
+[2026-12-07 09:26:12] speed sample: 87.21 MB/s
+[2026-12-07 09:26:27] speed sample: 0.00 MB/s
+[2026-12-07 09:26:42] speed sample: 0.00 MB/s
+[2026-12-07 09:26:57] speed sample: 0.00 MB/s
+[2026-12-07 09:27:12] speed sample: 81.52 MB/s
+[2026-12-07 09:27:27] speed sample: 79.79 MB/s
+[2026-12-07 09:27:42] speed sample: 0.00 MB/s
+[2026-12-07 09:27:57] speed sample: 90.35 MB/s
